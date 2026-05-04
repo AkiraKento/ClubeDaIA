@@ -1,0 +1,21 @@
+properties:
+  file.name:
+    displayName: Fármaco
+  note.classe_farmacologica:
+    displayName: Classe Farmacológica
+  note.aliases:
+    displayName: Nome Comercial
+views:
+  - type: table
+    name: Bulário
+    filters:
+      and:
+        - tipo == "farmaco"
+        - file.inFolder("010_MKB/012_Farmacopedia")
+    order:
+      - file.name
+      - aliases
+      - classe_farmacologica
+      - tags
+    columnSize:
+      file.name: 96

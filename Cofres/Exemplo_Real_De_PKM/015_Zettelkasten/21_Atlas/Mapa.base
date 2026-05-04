@@ -1,0 +1,42 @@
+views:
+  - type: table
+    name: Tabela
+    filters:
+      and:
+        - tipo == "atomic_note"
+        - '!file.tags.contains("question")'
+    groupBy:
+      property: tags
+      direction: DESC
+    order:
+      - file.name
+      - tags
+    sort: []
+  - type: list
+    name: Dúvidas
+    filters:
+      and:
+        - file.tags.contains("question")
+    groupBy:
+      property: tags
+      direction: ASC
+    order:
+      - file.name
+      - tags
+    indentProperties: false
+  - type: table
+    name: Medicações
+    filters:
+      and:
+        - file.tags.contains("medicamento")
+    order:
+      - file.name
+      - file.backlinks
+      - file.links
+      - file.path
+      - aliases
+    indentProperties: false
+    markers: number
+    separator: ;
+    columnSize:
+      file.path: 397

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA Agêntica: Claude Code & Obsidian - Clube da IA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { background-color: #F9F7F3; color: #2D3748; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .chart-container { position: relative; width: 100%; max-width: 600px; margin-left: auto; margin-right: auto; height: 350px; max-height: 400px; }
+        .workflow-box { transition: all 0.3s ease; }
+        .workflow-box:hover { transform: translateY(-5px); box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); }
+        .accordion-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
+    </style>
+</head>
+<body class="antialiased pb-20">
+    <header class="max-w-5xl mx-auto pt-16 pb-12 px-6 text-center">
+        <div class="inline-block bg-[#2D3748] text-white px-4 py-1 rounded-full text-sm font-semibold tracking-wide mb-4">CLUBE DA IA &bull; ENDOLIFE</div>
+        <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6 leading-tight">A Revolução do Conhecimento com <span class="text-[#D97757]">IA Agêntica</span></h1>
+        <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">Apresentação estruturada sobre como a integração entre <strong>Claude Code</strong> e <strong>Obsidian</strong> transforma um acervo de anotações estático em um ecossistema vivo, autônomo e 100% privado.</p>
+    </header>
+    <main class="max-w-5xl mx-auto px-6 space-y-16">
+        <section class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
+            <div class="mb-8 text-center">
+                <h2 class="text-2xl font-bold text-gray-800">O Paradigma: Conversacional vs. Agêntica</h2>
+                <p class="text-gray-500 mt-2">Passe o mouse sobre os cards para entender a evolução do papel da IA.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="group bg-[#F9F7F3] p-6 rounded-xl border border-gray-200 hover:bg-[#2D3748] hover:text-white transition-colors duration-300 cursor-default">
+                    <div class="text-4xl mb-4">&#128172;</div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-white">IA Conversacional</h3>
+                    <ul class="space-y-2 text-sm text-gray-600 group-hover:text-gray-300">
+                        <li>&#8226; Responde apenas a prompts (reativa).</li>
+                        <li>&#8226; Depende do usuário copiar e colar informações.</li>
+                        <li>&#8226; Isolada em uma interface web (chat).</li>
+                        <li>&#8226; Não possui acesso ao sistema de arquivos local.</li>
+                    </ul>
+                </div>
+                <div class="group bg-[#F9F7F3] p-6 rounded-xl border border-gray-200 hover:bg-[#D97757] hover:text-white transition-colors duration-300 cursor-default">
+                    <div class="text-4xl mb-4">&#9881;&#65039;</div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-white">IA Agêntica</h3>
+                    <ul class="space-y-2 text-sm text-gray-600 group-hover:text-white">
+                        <li>&#8226; Planeja e executa ações de forma autônoma.</li>
+                        <li>&#8226; Lê, edita e cria arquivos diretamente.</li>
+                        <li>&#8226; Opera ferramentas (CLI, Scripts).</li>
+                        <li>&#8226; Funciona em loop contínuo para atingir um objetivo.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">Os Pilares Tecnológicos</h2>
+            <p class="text-center text-gray-600 mb-8 max-w-2xl mx-auto">Compreender a natureza de cada ferramenta é essencial para entender por que a combinação delas é tão poderosa no contexto de gestão de conhecimento.</p>
+            <div class="flex justify-center space-x-8 border-b border-gray-200 mb-6">
+                <button onclick="switchTab('claude')" id="btn-claude" class="pb-3 text-lg text-gray-500 hover:text-gray-800 transition">Claude Code (CLI)</button>
+                <button onclick="switchTab('obsidian')" id="btn-obsidian" class="pb-3 text-lg text-gray-500 hover:text-gray-800 transition">Obsidian (Local Markdown)</button>
+            </div>
+            <div id="content-claude" class="block">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-xl font-bold text-[#D97757] mb-3">O Agente Ativo</h3>
+                        <p class="text-gray-700 mb-4">O Claude Code é uma interface de linha de comando (CLI) que traz a inteligência do modelo Claude diretamente para o terminal do usuário.</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start"><span class="text-green-500 mr-2">&#10003;</span><span><strong>Acesso Local:</strong> Capacidade de ler e gravar arquivos diretamente no disco rígido.</span></li>
+                            <li class="flex items-start"><span class="text-green-500 mr-2">&#10003;</span><span><strong>Janela de Contexto Expandida:</strong> Pode ler milhares de arquivos simultaneamente para análises profundas.</span></li>
+                            <li class="flex items-start"><span class="text-green-500 mr-2">&#10003;</span><span><strong>Execução de Código:</strong> Pode rodar scripts, testar plugins e formatar dados automaticamente.</span></li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-900 text-green-400 p-4 rounded-lg font-mono text-sm shadow-inner">
+                        <p class="text-gray-500 mb-2"># Exemplo de comando no terminal</p>
+                        <p>> claude "Analise todos os arquivos .md na pasta /Reunioes, extraia as tarefas pendentes e crie um arquivo tarefas_consolidadas.md"</p>
+                        <p class="mt-4 text-yellow-300">Claude: Lendo 45 arquivos...</p>
+                        <p class="text-yellow-300">Claude: Criando tarefas_consolidadas.md...</p>
+                        <p class="text-green-400">Claude: Tarefa concluída com sucesso.</p>
+                    </div>
+                </div>
+            </div>
+            <div id="content-obsidian" class="hidden">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="order-2 md:order-1 flex justify-center">
+                        <div class="relative w-64 h-64 border-2 border-dashed border-[#7C3AED] rounded-full flex items-center justify-center bg-purple-50">
+                            <div class="absolute w-12 h-12 bg-[#7C3AED] text-white rounded-full flex items-center justify-center shadow-lg text-xs font-bold" style="top:10%;left:20%">Nota A</div>
+                            <div class="absolute w-16 h-16 bg-[#7C3AED] text-white rounded-full flex items-center justify-center shadow-lg text-xs font-bold" style="bottom:15%;left:10%">Nota B</div>
+                            <div class="absolute w-14 h-14 bg-[#7C3AED] text-white rounded-full flex items-center justify-center shadow-lg text-xs font-bold" style="top:30%;right:10%">Nota C</div>
+                            <div class="absolute w-20 h-20 bg-purple-800 text-white rounded-full flex items-center justify-center shadow-lg text-sm font-bold z-10">Índice</div>
+                            <div class="absolute w-32 border-t-2 border-purple-300" style="top:40%;left:25%;transform:rotate(20deg)"></div>
+                            <div class="absolute w-24 border-t-2 border-purple-300" style="top:60%;left:35%;transform:rotate(-45deg)"></div>
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2">
+                        <h3 class="text-xl font-bold text-[#7C3AED] mb-3">A Base de Conhecimento</h3>
+                        <p class="text-gray-700 mb-4">O Obsidian é um aplicativo de anotações "offline-first". Todo o conhecimento (o "Vault") é salvo em arquivos de texto simples (Markdown).</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start"><span class="text-purple-500 mr-2">&#10003;</span><span><strong>Privacidade Total:</strong> Os dados ficam no seu dispositivo, não em uma nuvem proprietária.</span></li>
+                            <li class="flex items-start"><span class="text-purple-500 mr-2">&#10003;</span><span><strong>Estrutura Aberta:</strong> Utiliza Markdown e YAML Frontmatter, tornando os dados 100% legíveis por máquinas (IAs).</span></li>
+                            <li class="flex items-start"><span class="text-purple-500 mr-2">&#10003;</span><span><strong>Knowledge Graph:</strong> Conecta ideias visualmente através de links bidirecionais (backlinks).</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-[#2D3748] text-white rounded-2xl shadow-md p-8">
+            <h2 class="text-2xl font-bold mb-4 text-center">O Fluxo Agêntico: "Human-in-the-loop"</h2>
+            <p class="text-gray-300 text-center mb-10 max-w-2xl mx-auto">Como a interação ocorre na prática. Embora a IA seja autônoma na execução técnica, o humano aprova ações críticas para garantir segurança contra alucinações de dados.</p>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
+                <div class="workflow-box bg-white text-gray-800 p-5 rounded-lg w-full md:w-1/4 text-center border-t-4 border-[#D97757]">
+                    <div class="text-3xl mb-2">&#128104;&#8205;&#128187;</div>
+                    <h4 class="font-bold mb-1">1. Intenção</h4>
+                    <p class="text-xs text-gray-600">Humano digita o comando em linguagem natural no terminal.</p>
+                </div>
+                <div class="text-2xl text-[#D97757] rotate-90 md:rotate-0">&#8594;</div>
+                <div class="workflow-box bg-white text-gray-800 p-5 rounded-lg w-full md:w-1/4 text-center border-t-4 border-blue-500">
+                    <div class="text-3xl mb-2">&#129302;</div>
+                    <h4 class="font-bold mb-1">2. Processamento</h4>
+                    <p class="text-xs text-gray-600">Claude lê arquivos do Obsidian, usa API para gerar lógica, cruza dados.</p>
+                </div>
+                <div class="text-2xl text-[#D97757] rotate-90 md:rotate-0">&#8594;</div>
+                <div class="workflow-box bg-[#F9F7F3] text-gray-800 p-5 rounded-lg w-full md:w-1/4 text-center border-2 border-yellow-500 relative">
+                    <div class="absolute -top-3 -right-3 bg-yellow-500 text-white text-xs px-2 py-1 rounded-full animate-pulse">Aprovação</div>
+                    <div class="text-3xl mb-2">&#9888;&#65039;</div>
+                    <h4 class="font-bold mb-1">3. Loop Humano</h4>
+                    <p class="text-xs text-gray-600">Agente pede permissão (Y/N) antes de deletar ou alterar muitos arquivos.</p>
+                </div>
+                <div class="text-2xl text-[#D97757] rotate-90 md:rotate-0">&#8594;</div>
+                <div class="workflow-box bg-white text-gray-800 p-5 rounded-lg w-full md:w-1/4 text-center border-t-4 border-[#7C3AED]">
+                    <div class="text-3xl mb-2">&#128193;</div>
+                    <h4 class="font-bold mb-1">4. Execução Local</h4>
+                    <p class="text-xs text-gray-600">Arquivos Markdown atualizados no Vault do Obsidian. Grafo enriquecido.</p>
+                </div>
+            </div>
+        </section>
+        <section class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">Análise de Desempenho PKM</h2>
+                    <p class="text-gray-600 mb-6">Comparativo do impacto da IA Agêntica na Gestão de Conhecimento Pessoal (PKM). O gráfico demonstra a evolução de um sistema passivo para um ecossistema ativo de informações.</p>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                            <h4 class="font-bold text-gray-800 flex items-center"><span class="text-[#D97757] mr-2">&#9632;</span> PKM Agêntico (Claude + Obsidian)</h4>
+                            <p class="text-sm text-gray-600 mt-1">Alta escalabilidade: A IA categoriza, refatora e cruza dados (RAG local superalimentado) com zero esforço manual pós-setup.</p>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                            <h4 class="font-bold text-gray-800 flex items-center"><span class="text-gray-400 mr-2">&#9632;</span> PKM Tradicional (Passivo)</h4>
+                            <p class="text-sm text-gray-600 mt-1">Depende inteiramente de disciplina humana para taxonomia, tags e links manuais. Alta fricção organizacional.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full flex justify-center">
+                    <div class="chart-container"><canvas id="pkmChart"></canvas></div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-2 text-center">Aplicações Práticas (Casos de Uso)</h2>
+            <p class="text-center text-gray-600 mb-8">Clique nos itens abaixo para explorar como utilizar esta sinergia no dia a dia.</p>
+            <div class="max-w-3xl mx-auto space-y-4">
+                <div class="border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left font-bold text-gray-800 bg-gray-50 hover:bg-gray-100 rounded-lg focus:outline-none flex justify-between items-center" onclick="toggleAccordion('acc1')">
+                        <span>1. Assistente de Pesquisa e Síntese (RAG Local)</span>
+                        <span id="icon-acc1" class="text-gray-500 transform transition-transform">&#9660;</span>
+                    </button>
+                    <div id="acc1" class="accordion-content bg-white px-6">
+                        <p class="py-4 text-gray-600 text-sm"><strong>Como funciona:</strong> Ao invés de usar uma IA generativa externa e colar textos, o Claude Code varre suas notas de pesquisa no Obsidian. Ele cruza informações de diferentes fontes locais, cria resumos temáticos e gera uma nova nota (ex: <code>Sintese_Projeto_X.md</code>) contendo links diretos para as notas originais no seu Vault.</p>
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left font-bold text-gray-800 bg-gray-50 hover:bg-gray-100 rounded-lg focus:outline-none flex justify-between items-center" onclick="toggleAccordion('acc2')">
+                        <span>2. Refatoração de Conhecimento e Limpeza de Dados</span>
+                        <span id="icon-acc2" class="text-gray-500 transform transition-transform">&#9660;</span>
+                    </button>
+                    <div id="acc2" class="accordion-content bg-white px-6">
+                        <p class="py-4 text-gray-600 text-sm"><strong>Como funciona:</strong> Ideal para padronizar YAML Frontmatter antigo. Você pede: "Atualize todas as notas na pasta /Clientes para incluir o campo 'status: ativo' no frontmatter". A IA agêntica realiza a edição em massa de centenas de arquivos <code>.md</code> em segundos, eliminando o trabalho braçal.</p>
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-lg">
+                    <button class="w-full px-6 py-4 text-left font-bold text-gray-800 bg-gray-50 hover:bg-gray-100 rounded-lg focus:outline-none flex justify-between items-center" onclick="toggleAccordion('acc3')">
+                        <span>3. Criação Autônoma de Plugins para Obsidian</span>
+                        <span id="icon-acc3" class="text-gray-500 transform transition-transform">&#9660;</span>
+                    </button>
+                    <div id="acc3" class="accordion-content bg-white px-6">
+                        <p class="py-4 text-gray-600 text-sm"><strong>Como funciona:</strong> O Claude Code pode programar em TypeScript diretamente na pasta oculta <code>.obsidian/plugins</code>. Você descreve o plugin que deseja (ex: "Crie um plugin que conte palavras apenas nos títulos"), e a IA escreve o código, compila e instala localmente, transformando usuários comuns em desenvolvedores de ferramentas customizadas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="text-center py-8 text-gray-500 text-sm mt-8">
+        <p>Preparado para o Clube da IA &bull; Dr. Guilherme Karam &bull; Endolife</p>
+    </footer>
+    <script>
+        function switchTab(tabId) {
+            ['claude','obsidian'].forEach(id => {
+                const btn = document.getElementById('btn-' + id);
+                btn.style.borderBottom = 'none';
+                btn.style.color = '#6B7280';
+                btn.style.fontWeight = 'normal';
+                document.getElementById('content-' + id).classList.add('hidden');
+            });
+            document.getElementById('content-' + tabId).classList.remove('hidden');
+            const activeBtn = document.getElementById('btn-' + tabId);
+            activeBtn.style.borderBottom = '3px solid #D97757';
+            activeBtn.style.color = '#D97757';
+            activeBtn.style.fontWeight = 'bold';
+        }
+        switchTab('claude');
+
+        function toggleAccordion(id) {
+            const content = document.getElementById(id);
+            const icon = document.getElementById('icon-' + id);
+            if (content.style.maxHeight && content.style.maxHeight !== '0px') {
+                content.style.maxHeight = '0';
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                content.style.maxHeight = content.scrollHeight + 'px';
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const ctx = document.getElementById('pkmChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'radar',
+                data: {
+                    labels: ['Autonomia de Organização','Velocidade de Busca','Segurança/Privacidade','Geração de Insights','Edição em Massa','Estruturação Visual (Grafo)'],
+                    datasets: [
+                        { label: 'PKM Agêntico (Claude + Obsidian)', data: [90,85,100,95,100,80], backgroundColor: 'rgba(217,119,87,0.2)', borderColor: 'rgba(217,119,87,1)', pointBackgroundColor: 'rgba(217,119,87,1)', borderWidth: 2 },
+                        { label: 'PKM Tradicional Passivo', data: [30,60,100,40,20,70], backgroundColor: 'rgba(156,163,175,0.2)', borderColor: 'rgba(156,163,175,1)', pointBackgroundColor: 'rgba(156,163,175,1)', borderWidth: 2 }
+                    ]
+                },
+                options: {
+                    responsive: true, maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom', labels: { font: { family: "'Segoe UI', sans-serif" } } },
+                        tooltip: { callbacks: { label: ctx => ctx.dataset.label + ': ' + ctx.raw + '% capacidade' } }
+                    },
+                    scales: {
+                        r: {
+                            angleLines: { color: 'rgba(0,0,0,0.1)' },
+                            grid: { color: 'rgba(0,0,0,0.1)' },
+                            pointLabels: {
+                                font: { size: 11, family: "'Segoe UI', sans-serif" },
+                                callback: function(val) {
+                                    const words = val.toString().split(' ');
+                                    const lines = []; let cur = '';
+                                    words.forEach(w => { if ((cur+w).length > 16) { lines.push(cur.trim()); cur = w+' '; } else { cur += w+' '; } });
+                                    lines.push(cur.trim()); return lines;
+                                }
+                            },
+                            suggestedMin: 0, suggestedMax: 100,
+                            ticks: { display: false }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:question",
+      "color": {
+        "a": 1,
+        "rgb": 16774912
+      }
+    },
+    {
+      "query": "path:\"020_Universidade/021_Aulas_Refinadas/Cirurgia Vascular\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    },
+    {
+      "query": "[\"tipo\":hub_tema]",
+      "color": {
+        "a": 1,
+        "rgb": 14725458
+      }
+    },
+    {
+      "query": "[\"tipo\":atomic_note]",
+      "color": {
+        "a": 1,
+        "rgb": 1249279
+      }
+    },
+    {
+      "query": "path:000_Inbox  ",
+      "color": {
+        "a": 1,
+        "rgb": 5431378
+      }
+    },
+    {
+      "query": "[\"tipo\":moc",
+      "color": {
+        "a": 1,
+        "rgb": 12521471
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": -1,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.1953125,
+  "repelStrength": 11.3541666666667,
+  "linkStrength": 0.546875,
+  "linkDistance": 500,
+  "scale": 0.8808841169427876,
+  "close": true
+}

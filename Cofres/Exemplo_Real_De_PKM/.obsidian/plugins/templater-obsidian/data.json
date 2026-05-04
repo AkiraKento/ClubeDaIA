@@ -1,0 +1,70 @@
+{
+  "command_timeout": 5,
+  "templates_folder": "999_Sistema/Templates",
+  "templates_pairs": [
+    [
+      "",
+      ""
+    ]
+  ],
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": false,
+  "enable_system_commands": false,
+  "shell_path": "",
+  "user_scripts_folder": "",
+  "enable_folder_templates": true,
+  "folder_templates": [
+    {
+      "folder": "010_MKB/011_BigAreas",
+      "template": "999_Sistema/Templates/TP_00_Hub_Tema.md"
+    },
+    {
+      "folder": "010_MKB/012_Farmacopedia",
+      "template": "999_Sistema/Templates/TP_03_Farmaco.md"
+    },
+    {
+      "folder": "010_MKB/013_Protocolos_Scores",
+      "template": "999_Sistema/Templates/TP_06_Protocolo_Score.md"
+    },
+    {
+      "folder": "010_MKB/015_Casos_Clínicos",
+      "template": "999_Sistema/Templates/TP_05_Caso_Clinico.md"
+    },
+    {
+      "folder": "010_MKB/014_Procedimentos",
+      "template": "999_Sistema/Templates/TP_04_Procedimento.md"
+    },
+    {
+      "folder": "020_Universidade/021_Aulas_Refinadas",
+      "template": "999_Sistema/Templates/TP_01_Aula_Refinada.md"
+    },
+    {
+      "folder": "030_Residência/031_Banco de Erros",
+      "template": "999_Sistema/Templates/TP_02_Erro_Residencia.md"
+    },
+    {
+      "folder": "000_Inbox",
+      "template": "999_Sistema/Templates/TP_000_Atomic_Notes.md"
+    },
+    {
+      "folder": "040_Library",
+      "template": "999_Sistema/Templates/TP_11_References.md"
+    }
+  ],
+  "enable_file_templates": false,
+  "file_templates": [
+    {
+      "regex": ".*",
+      "template": ""
+    }
+  ],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [
+    ""
+  ],
+  "startup_templates": [
+    ""
+  ],
+  "intellisense_render": 1
+}

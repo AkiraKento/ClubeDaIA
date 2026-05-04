@@ -1,0 +1,1 @@
+Associada a maior incidência de [[Aula_Linfedema e Erisipela_Linfangites|Linfedema]]

@@ -1,0 +1,481 @@
+{
+  "main": {
+    "id": "15963b4ee51401a3",
+    "type": "split",
+    "children": [
+      {
+        "id": "5dddfdda69d28e7d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d06ba939b3eadfe6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "020_Universidade/021_Aulas_Refinadas/Ginecologia/Aula_CâncerDeMama.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": false
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Aula_CâncerDeMama"
+            }
+          },
+          {
+            "id": "58d94f24787b18ca",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "020_Universidade/021_Aulas_Refinadas/Otorrino_CCP/Aula_NóduloseCâncerdeTireóide.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Aula_NóduloseCâncerdeTireóide"
+            }
+          },
+          {
+            "id": "50e724dadc1beb5a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "000_Inbox/Drenagem Linfática da Tireóide.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Drenagem Linfática da Tireóide"
+            }
+          },
+          {
+            "id": "a7b5df76a9daf0c4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "020_Universidade/021_Aulas_Refinadas/Cirurgia Vascular/Aula_OclusãoArterialAguda_AneurismaDeAortaAbdominal.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Aula_OclusãoArterialAguda_AneurismaDeAortaAbdominal"
+            }
+          },
+          {
+            "id": "7e4a4a1fc1901f43",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "000_Inbox/Oclusão Arterial Aguda.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Oclusão Arterial Aguda"
+            }
+          },
+          {
+            "id": "45c88e0438fba060",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "020_Universidade/021_Aulas_Refinadas/Endocrinologia/Aula_Hipercortisolismo.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Aula_Hipercortisolismo"
+            }
+          },
+          {
+            "id": "2ab28bfbadbb9409",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "020_Universidade/021_Aulas_Refinadas/Endocrinologia/Aula_Contaminação de Alimentos por Aditivos e Agrotóxicos.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Aula_Contaminação de Alimentos por Aditivos e Agrotóxicos"
+            }
+          },
+          {
+            "id": "829b78554637a7c3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "010_MKB/011_BigAreas/Clínica_Médica/Hematologia/00_MOC_Hematologia.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "00_MOC_Hematologia"
+            }
+          },
+          {
+            "id": "5205be8ab854281d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "020_Universidade/021_Aulas_Refinadas/Endocrinologia/Aula_Hipercortisolismo.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Aula_Hipercortisolismo"
+            }
+          }
+        ],
+        "currentTab": 7
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5b52f48c1cdf0bf8",
+    "type": "split",
+    "children": [
+      {
+        "id": "5cdcd929ce33bccb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8eb195f052e2d5f2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "401d15ee5e10fe2e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "90da52c793e09d2b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8f636782606e92d2",
+    "type": "split",
+    "children": [
+      {
+        "id": "f2446396e175a6ef",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2632d0854a93fcc5",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "001_Cockpit/Control_Hub.base",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para Control_Hub"
+            }
+          },
+          {
+            "id": "bbcf72b5877f1229",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "001_Cockpit/Control_Hub.base",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para Control_Hub"
+            }
+          },
+          {
+            "id": "0e9edfb60aebe23f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "269c950b5c51c867",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "fcfcdc816ec19eff",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "000_Inbox/Ordem do Carnaval.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de Ordem do Carnaval"
+            }
+          },
+          {
+            "id": "32919054f693f688",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "010_MKB/011_BigAreas/Clínica_Médica/Hematologia/00_MOC_Hematologia.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.6666666602219736,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Gráfico de 00_MOC_Hematologia"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 424.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "audio-recorder:Começar/parar a gravação de áudio": false,
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false,
+      "templater-obsidian:Templater": false,
+      "callout-manager:Insert Callout": false,
+      "omnisearch:Omnisearch": false
+    }
+  },
+  "active": "829b78554637a7c3",
+  "lastOpenFiles": [
+    "010_MKB/011_BigAreas/Clínica_Médica/Hematologia/HEM1_Abordagem Inicial da Anemia.md",
+    "010_MKB/011_BigAreas/Clínica_Médica/Hematologia/Hemofilias.md",
+    "015_Zettelkasten/22_Atomic_Notes/Retinopatia da Prematuridade.md",
+    "015_Zettelkasten/22_Atomic_Notes/Teste do Olhinho.md",
+    "015_Zettelkasten/22_Atomic_Notes/Oftalmologia em Pediatria.md",
+    "020_Universidade/021_Aulas_Refinadas/Oftalmologia/Aula_Oftalmopediatria.md",
+    "020_Universidade/021_Aulas_Refinadas/Oftalmologia/Aula_EmergênciasEmOftalmologia.md",
+    "020_Universidade/021_Aulas_Refinadas/Cirurgia Geral/Aula_Resposta Metabólica ao Trauma Cirúrgico.md",
+    "015_Zettelkasten/22_Atomic_Notes/Análoga ao Jejum.md",
+    "020_Universidade/021_Aulas_Refinadas/Otorrino_CCP/Aula_FaringoamidalitesVirais_FaringoamidalitesBacterianas.md",
+    "001_Cockpit/00_Medical Cockpit.md",
+    "000_Inbox/~syncthing~Alterações Oculares DM related.md.tmp",
+    "000_Inbox/Exsudatos Algodonosos.md",
+    "000_Inbox/~syncthing~Exsudatos Algodonosos.md.tmp",
+    "000_Inbox/Alterações Oculares DM related.md",
+    "000_Inbox/Sem título.md",
+    "000_Inbox/~syncthing~Sem título.md.tmp",
+    "020_Universidade/021_Aulas_Refinadas/Oftalmologia/~syncthing~Aula_RetinopatiaDiabética.md.tmp",
+    "020_Universidade/021_Aulas_Refinadas/Oftalmologia/Aula_RetinopatiaDiabética.md",
+    "020_Universidade/021_Aulas_Refinadas/Ginecologia/Aula_AnticoncepçãoHormonal.md",
+    "020_Universidade/021_Aulas_Refinadas/Ginecologia/Aula_AnticoncepçãoDefinitiva_DispositivoIntraUterino.md",
+    "020_Universidade/021_Aulas_Refinadas/Ginecologia/~syncthing~Aula_AnticoncepçãoDefinitiva_DispositivoIntraUterino.md.tmp",
+    "020_Universidade/021_Aulas_Refinadas/Ginecologia/~syncthing~Aula_AnticoncepçãoHormonal.md.tmp",
+    "000_Inbox/Período de Carência.md",
+    "020_Universidade/021_Aulas_Refinadas/Endocrinologia/Aula_Contaminação de Alimentos por Aditivos e Agrotóxicos.md",
+    "000_Inbox/Síndrome de Cushing.md",
+    "000_Inbox/Doença de Cushing.md",
+    "020_Universidade/021_Aulas_Refinadas/Endocrinologia/Aula_Hipercortisolismo.md",
+    "000_Inbox/Fracionamento do Sangue.md",
+    "020_Universidade/021_Aulas_Refinadas/Hematologia/Aula_UsoRacionalDeHemocomponentes.md",
+    "000_Inbox/Aneurismas Arteriais.md",
+    "000_Inbox/Oclusão Arterial Aguda.md",
+    "001_Cockpit/GRADE HORARIA MEDICINA 2026.1.PDF",
+    "001_Cockpit/Control_Hub.base",
+    "001_Cockpit/Control_Aulas.base",
+    "000_Inbox/~syncthing~Crise Adrenal - Addisoniana.md.tmp",
+    "999_Sistema/Anexos/Pasted image 20260303194325.png",
+    "999_Sistema/Anexos/Pasted image 20260303194119.png",
+    "999_Sistema/Anexos/Pasted image 20260303192521.png",
+    "999_Sistema/Anexos/Pasted image 20260303191359.png",
+    "999_Sistema/Anexos/Pasted image 20260303191348.png",
+    "999_Sistema/Anexos/Pasted image 20260303184316.png",
+    "999_Sistema/Anexos/Pasted image 20260218113552.png",
+    "999_Sistema/Anexos/Pasted image 20260218112758.png",
+    "999_Sistema/Anexos/Tabela ATLS.png",
+    "999_Sistema/Anexos/Tabela Glicêmica.png",
+    "Sem título 1.canvas",
+    "Sem título.canvas"
+  ]
+}

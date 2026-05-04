@@ -1,0 +1,2 @@
+
+"event_logs:sources:deleted": {"key":"sources:deleted","ct":1862,"first_at":1777926383354,"last_at":1777929609312,"class_name":"EventLog","event_sources":{"obsidian:vault.delete":1862}},

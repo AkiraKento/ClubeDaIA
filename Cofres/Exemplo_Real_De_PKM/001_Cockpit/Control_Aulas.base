@@ -1,0 +1,28 @@
+properties:
+  note.disciplina:
+    displayName: Matéria
+  note.professor:
+    displayName: Docente
+  note.status_unimes_refino:
+    displayName: Refino
+views:
+  - type: table
+    name: Tabela
+    filters:
+      and:
+        - tipo == "anotacao_aula"
+        - '!file.inFolder("999_Sistema/Templates")'
+    groupBy:
+      property: disciplina
+      direction: ASC
+    order:
+      - file.name
+      - dúvida
+      - file.ctime
+      - status_unimes_refino
+      - professor
+      - tema_relacionado
+      - disciplina
+    columnSize:
+      file.name: 452
+      note.status_unimes_refino: 156

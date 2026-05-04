@@ -1,0 +1,343 @@
+{
+  "main": {
+    "id": "0c4804cb34397455",
+    "type": "split",
+    "children": [
+      {
+        "id": "8c2d09d566b3f446",
+        "type": "tabs",
+        "dimension": 77.11213517665131,
+        "children": [
+          {
+            "id": "ad8ed2be69d7a442",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "020_Universidade/021_Aulas_Refinadas/Otorrino_CCP/Aula_CâncerDaPeleEmCabeçaePescoço.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Aula_CâncerDaPeleEmCabeçaePescoço"
+            }
+          },
+          {
+            "id": "17e7e3b5ee415412",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "000_Inbox/Racional dos Cânceres de Pele em Cabeça e Pescoço.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Racional dos Cânceres de Pele em Cabeça e Pescoço"
+            }
+          },
+          {
+            "id": "027da6239681e203",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "020_Universidade/021_Aulas_Refinadas/Endocrinologia/Aula_Panhipopituarismo.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Aula_Panhipopituarismo"
+            }
+          },
+          {
+            "id": "de2ee65e5a29854b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "000_Inbox/Hipopituarismo.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Hipopituarismo"
+            }
+          }
+        ],
+        "currentTab": 3
+      },
+      {
+        "id": "ee4e9cebc029823e",
+        "type": "tabs",
+        "dimension": 22.887864823348693,
+        "children": [
+          {
+            "id": "d8870514d54edb59",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "000_Inbox/Hipopituarismo.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.8441724423605422,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "aa7c29f8f329ae86",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "cb38c4a24f06cb42",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Explorador de arquivos"
+        }
+      },
+      {
+        "id": "1c245f0d6bf1ad0a",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "tag:#question",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Procurar"
+        }
+      },
+      {
+        "id": "b6516932e65fb140",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Etiquetas"
+        }
+      },
+      {
+        "id": "91af2738326f9f0d",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "Todas as propriedades"
+        }
+      },
+      {
+        "id": "4cfb90f7dd2401a3",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Marcadores"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "53f2ae42f18f8990",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "1b91b9351b584ee3",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "000_Inbox/Hipopituarismo.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": false
+          },
+          "icon": "links-coming-in",
+          "title": "Links inversos"
+        }
+      },
+      {
+        "id": "a4fc562026844bb2",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "000_Inbox/Contusão miocárdica.md",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Links de saída"
+        }
+      },
+      {
+        "id": "0848f6b6a0c463ff",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "000_Inbox/Contusão miocárdica.md",
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Sumário"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "omnisearch:Omnisearch": false,
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false,
+      "templater-obsidian:Templater": false,
+      "callout-manager:Insert Callout": false,
+      "audio-recorder:Começar/parar a gravação de áudio": false
+    }
+  },
+  "active": "d8870514d54edb59",
+  "lastOpenFiles": [
+    "020_Universidade/021_Aulas_Refinadas/Endocrinologia/Aula_Panhipopituarismo.md",
+    "000_Inbox/Hipopituarismo.md",
+    "020_Universidade/021_Aulas_Refinadas/Cirurgia Geral/Aula_Nutriçao em Cirurgia.md",
+    "000_Inbox/Cirurgia Micrográfica de Mohs.md",
+    "020_Universidade/021_Aulas_Refinadas/Otorrino_CCP/Aula_CâncerDeLaringe.md",
+    "000_Inbox/Racional dos Cânceres de Pele em Cabeça e Pescoço.md",
+    "020_Universidade/021_Aulas_Refinadas/Otorrino_CCP/Aula_CâncerDaPeleEmCabeçaePescoço.md",
+    "015_Zettelkasten/22_Atomic_Notes/Retinopatia da Prematuridade.md",
+    "000_Inbox/Hemostasia secundária.md",
+    "020_Universidade/021_Aulas_Refinadas/Ginecologia/Aula_CâncerdeColoUterino.md",
+    "000_Inbox/Diagnóstico.md",
+    "000_Inbox/Histopatologia da NIC.md",
+    "000_Inbox/Fatores de Risco para a NIC.md",
+    "000_Inbox/Prevalência das Neoplasias Ginecológicas.md",
+    "020_Universidade/021_Aulas_Refinadas/Ginecologia/Aula_NICeHPV.md",
+    "020_Universidade/021_Aulas_Refinadas/Hematologia/Aula_Hemostasia_Hemofilias.md",
+    "000_Inbox/Complicações da Parotidectomia.md",
+    "000_Inbox/Métodos Diagnósticos das Vias Salivares.md",
+    "000_Inbox/Sialografia.md",
+    "000_Inbox/Carcinoma Mucoepidermóide.md",
+    "000_Inbox/Tumor de Whartin.md",
+    "000_Inbox/Adenoma Pleiomórfico.md",
+    "015_Zettelkasten/22_Atomic_Notes/Teste do Olhinho.md",
+    "020_Universidade/021_Aulas_Refinadas/Oftalmologia/Aula_RetinopatiaDaPrematuridade.md",
+    "000_Inbox/Sem título.md",
+    "000_Inbox/Conduta e Tratamento.md",
+    "999_Sistema/Anexos/Recording 20260317150159.m4a",
+    "015_Zettelkasten/21_Atlas/Mapa.base",
+    "999_Sistema/Anexos/Exames_LA_2022.pdf",
+    "999_Sistema/Anexos/Recording 20260226110257.m4a",
+    "999_Sistema/Anexos/Recording 20260226093344.m4a",
+    "Avaliação da Circunferência Abdominal",
+    "001_Cockpit/Control_Hub.base",
+    "000_Inbox/Sem título",
+    "999_Sistema/Anexos/Approach to the differential diagnosis of leg ulcers - UpToDate.pdf",
+    "999_Sistema/Anexos/Overview of lower extremity chronic venous disease - UpToDate.pdf",
+    "999_Sistema/Anexos/Tabela Glicêmica.png"
+  ]
+}

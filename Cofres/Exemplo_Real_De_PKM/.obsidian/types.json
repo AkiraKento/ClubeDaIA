@@ -1,0 +1,21 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "status_ninjacards": "checkbox",
+    "tema_relacionado": "text",
+    "status_unimes_refino": "checkbox",
+    "status_unimes_aula": "checkbox",
+    "status_shadowcards": "checkbox",
+    "status_questoes": "checkbox",
+    "status_medcards": "checkbox",
+    "status_aula_medcurso": "checkbox",
+    "classe_farmacologica": "multitext",
+    "area": "multitext",
+    "disciplina": "multitext",
+    "professor": "multitext",
+    "OslerCards": "checkbox",
+    "dúvida": "checkbox"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "cssTheme": "Border",
+  "accentColor": "#107f3a",
+  "theme": "system",
+  "nativeMenus": false,
+  "baseFontSizeAction": true,
+  "showRibbon": true,
+  "textFontFamily": "lato",
+  "baseFontSize": 12
+}

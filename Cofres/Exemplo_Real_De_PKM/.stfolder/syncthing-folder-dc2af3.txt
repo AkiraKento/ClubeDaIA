@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: t5j2g-prkvc
+created: 2026-01-23T10:37:10-03:00

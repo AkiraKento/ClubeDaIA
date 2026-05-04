@@ -1,0 +1,13 @@
+{
+  "livePreview": true,
+  "propertiesInDocument": "visible",
+  "openBehavior": "file:000_Cockpit/Medical Cockpit",
+  "alwaysUpdateLinks": true,
+  "defaultViewMode": "preview",
+  "promptDelete": false,
+  "attachmentFolderPath": "999_Sistema/Anexos",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "000_Inbox",
+  "showLineNumber": false,
+  "readableLineLength": true
+}

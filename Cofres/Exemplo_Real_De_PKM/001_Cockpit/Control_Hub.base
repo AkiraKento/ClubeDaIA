@@ -1,0 +1,305 @@
+filters:
+  and:
+    - file.inFolder("010_MKB/011_BigAreas")
+    - file.hasTag("hub")
+formulas:
+  Percentual: qtd_acertos/qtd_total_questoes
+properties:
+  note.status_aula_medcurso:
+    displayName: Aula Medcurso
+  note.status_medcards:
+    displayName: MedCards
+  note.status_ninjacards:
+    displayName: NinjaCards
+  note.status_questoes:
+    displayName: Questões
+  note.status_unimes_aula:
+    displayName: Aula Unimes
+  note.status_unimes_refino:
+    displayName: Transcrição de Anotação
+  note.status_shadowcards:
+    displayName: ShadowCards
+  note.qtd_acertos:
+    displayName: Acertos
+  note.qtd_total_questoes:
+    displayName: Total
+  note.status_lightcards:
+    displayName: LightCards
+  file.name:
+    displayName: Tema
+  note.area:
+    displayName: Especialidade
+  note.OslerCards:
+    displayName: ERRADO PORRA
+  note.status_oslercards:
+    displayName: OslerCards
+views:
+  - type: table
+    name: Tabelão Geral
+    filters:
+      and:
+        - file.inFolder("010_MKB/011_BigAreas")
+        - file.hasTag("hub")
+    groupBy:
+      property: area
+      direction: ASC
+    order:
+      - data_criacao
+      - file.name
+      - area
+      - status_oslercards
+      - status_medcards
+      - status_aula_medcurso
+      - status_ninjacards
+      - status_questoes
+      - status_lightcards
+      - status_unimes_aula
+      - status_unimes_refino
+      - status_shadowcards
+      - qtd_acertos
+      - qtd_total_questoes
+      - formula.Percentual
+      - file.mtime
+      - file.backlinks
+    sort:
+      - property: status_medcards
+        direction: DESC
+      - property: file.backlinks
+        direction: DESC
+      - property: area
+        direction: DESC
+      - property: status_unimes_aula
+        direction: DESC
+      - property: file.mtime
+        direction: DESC
+      - property: data_criacao
+        direction: DESC
+      - property: tags
+        direction: ASC
+      - property: status_ninjacards
+        direction: DESC
+      - property: status_aula_medcurso
+        direction: DESC
+      - property: status_lightcards
+        direction: DESC
+      - property: status_unimes_refino
+        direction: DESC
+    columnSize:
+      file.name: 351
+      note.area: 223
+      note.status_oslercards: 121
+      note.status_medcards: 126
+      note.status_aula_medcurso: 144
+      note.status_unimes_refino: 201
+      note.status_shadowcards: 122
+      note.qtd_acertos: 119
+      note.qtd_total_questoes: 120
+      formula.Percentual: 108
+  - type: cards
+    name: Mapa Geral
+    filters:
+      and:
+        - file.inFolder("010_MKB/011_BigAreas")
+        - file.hasTag("hub")
+    order:
+      - file.name
+      - status_aula_medcurso
+      - status_medcards
+      - status_ninjacards
+      - status_questoes
+      - status_shadowcards
+      - status_unimes_aula
+      - qtd_acertos
+      - qtd_total_questoes
+  - type: table
+    name: Tabela CM
+    filters:
+      and:
+        - file.inFolder("010_MKB/011_BigAreas/Clínica_Médica")
+    groupBy:
+      property: area
+      direction: ASC
+    order:
+      - file.name
+      - data_criacao
+      - area
+      - status_medcards
+      - status_aula_medcurso
+      - status_ninjacards
+      - status_questoes
+      - status_lightcards
+      - status_unimes_aula
+      - status_unimes_refino
+      - status_shadowcards
+      - tags
+      - qtd_acertos
+      - qtd_total_questoes
+      - formula.Percentual
+    sort:
+      - property: area
+        direction: ASC
+      - property: status_aula_medcurso
+        direction: DESC
+      - property: status_lightcards
+        direction: DESC
+      - property: formula.Percentual
+        direction: ASC
+      - property: status_unimes_refino
+        direction: DESC
+    columnSize:
+      file.name: 233
+      note.status_aula_medcurso: 132
+      note.status_shadowcards: 122
+      note.qtd_acertos: 119
+      note.qtd_total_questoes: 120
+      formula.Percentual: 140
+  - type: table
+    name: Tabela Ped
+    filters:
+      or:
+        - file.inFolder("010_MKB/011_BigAreas/Pediatria")
+        - area.contains("Pediatria")
+    order:
+      - file.name
+      - data_criacao
+      - area
+      - status_medcards
+      - status_aula_medcurso
+      - status_ninjacards
+      - status_questoes
+      - status_lightcards
+      - status_unimes_aula
+      - status_unimes_refino
+      - status_shadowcards
+      - tags
+      - qtd_acertos
+      - qtd_total_questoes
+      - formula.Percentual
+    sort:
+      - property: status_aula_medcurso
+        direction: DESC
+      - property: status_lightcards
+        direction: DESC
+      - property: formula.Percentual
+        direction: ASC
+      - property: status_unimes_refino
+        direction: DESC
+    columnSize:
+      file.name: 233
+      note.status_aula_medcurso: 132
+      note.status_shadowcards: 122
+      note.qtd_acertos: 119
+      note.qtd_total_questoes: 120
+      formula.Percentual: 140
+  - type: table
+    name: Tabelão GO
+    filters:
+      and:
+        - file.inFolder("010_MKB/011_BigAreas/Ginecologia_Obstetrícia")
+    order:
+      - file.name
+      - data_criacao
+      - area
+      - status_medcards
+      - status_oslercards
+      - status_aula_medcurso
+      - status_ninjacards
+      - status_questoes
+      - status_lightcards
+      - status_unimes_aula
+      - status_unimes_refino
+      - status_shadowcards
+      - tags
+      - qtd_acertos
+      - qtd_total_questoes
+      - formula.Percentual
+    sort:
+      - property: status_aula_medcurso
+        direction: DESC
+      - property: status_lightcards
+        direction: DESC
+      - property: formula.Percentual
+        direction: ASC
+      - property: status_unimes_refino
+        direction: DESC
+    columnSize:
+      file.name: 233
+      note.status_aula_medcurso: 132
+      note.status_shadowcards: 122
+      note.qtd_acertos: 119
+      note.qtd_total_questoes: 120
+      formula.Percentual: 140
+  - type: table
+    name: Tabelão CG
+    filters:
+      and:
+        - file.inFolder("010_MKB/011_BigAreas/Cirurgia_Geral")
+    order:
+      - file.name
+      - data_criacao
+      - area
+      - status_medcards
+      - status_aula_medcurso
+      - status_ninjacards
+      - status_questoes
+      - status_lightcards
+      - status_unimes_aula
+      - status_unimes_refino
+      - status_shadowcards
+      - tags
+      - qtd_acertos
+      - qtd_total_questoes
+      - formula.Percentual
+    sort:
+      - property: status_aula_medcurso
+        direction: DESC
+      - property: status_lightcards
+        direction: DESC
+      - property: formula.Percentual
+        direction: ASC
+      - property: status_unimes_refino
+        direction: DESC
+    columnSize:
+      file.name: 233
+      note.status_aula_medcurso: 132
+      note.status_shadowcards: 122
+      note.qtd_acertos: 119
+      note.qtd_total_questoes: 120
+      formula.Percentual: 140
+  - type: table
+    name: Tabela Preventiva
+    filters:
+      and:
+        - file.inFolder("010_MKB/011_BigAreas/Medicina_Preventiva")
+    order:
+      - file.name
+      - data_criacao
+      - area
+      - status_medcards
+      - status_aula_medcurso
+      - status_ninjacards
+      - status_questoes
+      - status_lightcards
+      - status_unimes_aula
+      - status_unimes_refino
+      - status_shadowcards
+      - tags
+      - qtd_acertos
+      - qtd_total_questoes
+      - formula.Percentual
+    sort:
+      - property: status_aula_medcurso
+        direction: DESC
+      - property: status_lightcards
+        direction: DESC
+      - property: formula.Percentual
+        direction: ASC
+      - property: status_unimes_refino
+        direction: DESC
+    columnSize:
+      file.name: 233
+      note.status_aula_medcurso: 132
+      note.status_shadowcards: 122
+      note.qtd_acertos: 119
+      note.qtd_total_questoes: 120
+      formula.Percentual: 140
